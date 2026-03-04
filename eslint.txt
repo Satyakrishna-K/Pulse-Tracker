@@ -1,0 +1,15 @@
+﻿
+C:\Users\satya\Documents\Project\Daily Tracker\src\components\DevMode.tsx
+  3:10  error  'format' is defined but never used  @typescript-eslint/no-unused-vars
+  5:10  error  'cn' is defined but never used      @typescript-eslint/no-unused-vars
+
+C:\Users\satya\Documents\Project\Daily Tracker\src\store\useHabitStore.ts
+   74:25  error  'willBeChecked' is never reassigned. Use 'const' instead   prefer-const
+   91:25  error  'maxStreak' is never reassigned. Use 'const' instead       prefer-const
+   93:25  error  'rewardUnlocked' is never reassigned. Use 'const' instead  prefer-const
+  105:21  error  'newMilestones' is never reassigned. Use 'const' instead   prefer-const
+  148:29  error  'missedDays' is never reassigned. Use 'const' instead      prefer-const
+
+Γ£û 7 problems (7 errors, 0 warnings)
+  5 errors and 0 warnings potentially fixable with the `--fix` option.
+
