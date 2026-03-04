@@ -1,10 +1,13 @@
 # ⚡ Pulse Tracker
 
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](blob/main/LICENSE)
+[![React](https://img.shields.io/badge/React-18-61DAFB.svg)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-7-646CFF.svg)](https://vitejs.dev)
+[![Standard](https://img.shields.io/badge/Code%20Style-Standard-brightgreen.svg)](https://standardjs.com)
+
 **Turn your habits into a high-performance ritual.**
 
 Pulse is a premium, gamified habit-tracking engine built for developers and high-achievers. It combines deep lifestyle analytics with RPG-style progression to help you build consistency that sticks.
-
-![Dashboard Preview](https://via.placeholder.com/1200x600?text=Pulse+Tracker+Dashboard+Preview)
 
 ---
 
